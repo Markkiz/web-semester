@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<link rel="stylesheet" href="../css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фитнес-клуб «Движение» — занятия</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="back-link" href="../index.html">← Все работы</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Фитнес-клуб «Движение»</a>
+      <nav aria-label="Основная навигация">
+        <ul class="menu">
+          <li><a href="#about">О клубе</a></li>
+          <li><a href="#classes">Занятия</a></li>
+          <li><a href="#schedule">Расписание</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a href="#signup">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Вводная часть ===== -->
+    <section class="container intro" id="about">
+      <h1>Подберите занятие по времени и нагрузке</h1>
+
+      <p>
+        В нашем клубе каждый посетитель может выбрать формат тренировки под свой
+        ритм жизни: утренние занятия для бодрого старта дня, дневные группы для
+        тех, кто работает посменно, и вечерние тренировки после работы. Мы
+        предлагаем три основных направления — растяжку, силовую тренировку и
+        кардио, — и каждое из них доступно на разных уровнях подготовки.
+      </p>
+
+      <p>
+        Перед началом занятий мы рекомендуем посмотреть расписание и обратить
+        внимание на уровень нагрузки: для новичков подойдут группы с пометкой
+        «Для начинающих», а опытные посетители могут выбрать более интенсивные
+        форматы. Все тренировки проходят под руководством инструкторов, которые
+        помогут скорректировать нагрузку и технику выполнения упражнений.
+      </p>
+
+      <h2>Что важно знать перед первым визитом</h2>
+      <ul class="features">
+        <li>Возьмите спортивную форму и сменную обувь — в зале и на растяжке они разные.</li>
+        <li>Приходите за 10–15 минут до начала, чтобы спокойно переодеться и размяться.</li>
+        <li>Сообщите инструктору об ограничениях по здоровью — он подберёт безопасный вариант.</li>
+        <li>После тренировки обязательно оставьте время на восстановление и питьевой режим.</li>
+      </ul>
+    </section>
+
+    <!-- ===== Карточки занятий ===== -->
+    <section class="container" id="classes">
+      <h2>Направления тренировок</h2>
+
+      <div class="cards">
+
+        <article class="card">
+          <img class="card__image" src="images/stretching.jpg"
+               alt="Группа выполняет упражнения на растяжку на ковриках">
+          <h3>Растяжка</h3>
+          <p class="card__caption">Гибкость и восстановление</p>
+          <p>
+            Плавные упражнения на все группы мышц, работа с осанкой и дыханием.
+            Подходит для восстановления после силовых нагрузок.
+          </p>
+          <p class="duration">Длительность: 60 минут</p>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="images/strength.jpg"
+               alt="Посетитель выполняет силовое упражнение с гантелями">
+          <h3>Силовая тренировка</h3>
+          <p class="card__caption">Сила и тонус</p>
+          <p>
+            Упражнения с собственным весом и инвентарём для развития мышц.
+            Инструктор следит за техникой и подбирает нагрузку.
+          </p>
+          <p class="duration">Длительность: 50 минут</p>
+        </article>
+
+        <article class="card">
+          <img class="card__image" src="images/cardio.jpg"
+               alt="Занятие кардио на беговых дорожках в зале">
+          <h3>Кардио</h3>
+          <p class="card__caption">Выносливость и энергия</p>
+          <p>
+            Интервальные и непрерывные нагрузки для сердца и лёгких.
+            Отличный вариант для тех, кто хочет повысить выносливость.
+          </p>
+          <p class="duration">Длительность: 45 минут</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Таблица расписания ===== -->
+    <section class="container" id="schedule">
+      <h2>Расписание занятий</h2>
+
+      <div class="table-scroll">
+        <table>
+          <caption>Учебное расписание на неделю (демонстрационные данные)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Занятие</th>
+              <th scope="col">День</th>
+              <th scope="col">Уровень</th>
+              <th scope="col">Минуты</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="starter">
+              <td>Растяжка — вводное занятие. Для начинающих</td>
+              <td>Понедельник</td>
+              <td>Начальный</td>
+              <td class="number">60</td>
+            </tr>
+            <tr>
+              <td>Силовая тренировка</td>
+              <td>Вторник</td>
+              <td>Средний</td>
+              <td class="number">50</td>
+            </tr>
+            <tr>
+              <td>Кардио</td>
+              <td>Среда</td>
+              <td>Начальный</td>
+              <td class="number">45</td>
+            </tr>
+            <tr>
+              <td>Растяжка</td>
+              <td>Четверг</td>
+              <td>Средний</td>
+              <td class="number">60</td>
+            </tr>
+            <tr>
+              <td>Силовая тренировка</td>
+              <td>Пятница</td>
+              <td>Продвинутый</td>
+              <td class="number">50</td>
+            </tr>
+            <tr>
+              <td>Кардио</td>
+              <td>Суббота</td>
+              <td>Средний</td>
+              <td class="number">45</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== Контакты ===== -->
+    <section class="container" id="contacts">
+      <h2>Как нас найти</h2>
+
+      <div class="contacts">
+        <div class="contacts__block">
+          <h3>Адрес</h3>
+          <address>
+            г. Йошкар-Ола,<br>
+            ул. Спортивная, д. 12,<br>
+            2-й этаж
+          </address>
+        </div>
+
+        <div class="contacts__block">
+          <h3>Телефон и почта</h3>
+          <p>
+            <a href="tel:+78362000000">+7 (8362) 00-00-00</a><br>
+            <a href="mailto:info@fit-dvizhenie.ru">info@fit-dvizhenie.ru</a>
+          </p>
+        </div>
+
+        <div class="contacts__block">
+          <h3>Часы работы</h3>
+          <p>
+            Пн–Пт: 07:00–22:00<br>
+            Сб–Вс: 09:00–20:00
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Форма записи ===== -->
+    <section class="container" id="signup">
+      <h2>Записаться на занятие</h2>
+
+      <form class="signup-form" action="#" method="post">
+        <div class="field">
+          <label for="name">Имя</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+
+        <fieldset class="field">
+          <legend>Выберите занятие</legend>
+          <label class="radio">
+            <input type="radio" name="class" value="stretching" checked>
+            Растяжка
+          </label>
+          <label class="radio">
+            <input type="radio" name="class" value="strength">
+            Силовая тренировка
+          </label>
+          <label class="radio">
+            <input type="radio" name="class" value="cardio">
+            Кардио
+          </label>
+        </fieldset>
+
+        <div class="field">
+          <label for="comment">Комментарий</label>
+          <textarea id="comment" name="comment" rows="4"
+                    placeholder="Например: удобное время, ограничения по здоровью"></textarea>
+        </div>
+
+        <button type="submit" class="button">Отправить заявку</button>
+        <p class="form-note">
+          Это учебная форма: данные не отправляются на сервер.
+        </p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Фитнес-клуб «Движение». Учебный проект.</p>
+      <p class="footer-contacts">
+        г. Йошкар-Ола, ул. Спортивная, 12 ·
+        <a href="tel:+78362000000">+7 (8362) 00-00-00</a> ·
+        <a href="mailto:info@fit-dvizhenie.ru">info@fit-dvizhenie.ru</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

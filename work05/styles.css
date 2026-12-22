@@ -1,0 +1,424 @@
+/* ============================================================
+   Фитнес-клуб «Движение» — стили
+   ============================================================ */
+
+/* Блочная модель */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ----- Базовая типографика ----- */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #243247;
+  background: #f3f6fa;
+}
+
+h1, h2, h3 {
+  color: #143d59;
+  margin-top: 0;
+}
+
+h1 { font-size: 2rem;    line-height: 1.2; margin-bottom: 1rem; }
+h2 { font-size: 1.5rem;  line-height: 1.3; margin: 2rem 0 1rem; }
+h3 { font-size: 1.15rem; margin-bottom: .25rem; }
+
+p { margin: 0 0 1rem; }
+
+/* Контейнер */
+.container {
+  width: min(100% - 2rem, 1100px);
+  margin-inline: auto;
+}
+
+/* ----- Ссылки ----- */
+a {
+  color: #075985;
+  text-underline-offset: .2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 3px solid #a16207;
+  outline-offset: 3px;
+}
+
+/* ----- Шапка и меню (Flexbox) ----- */
+.site-header {
+  background: #143d59;
+  color: #fff;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  padding: 1rem 0;
+}
+
+.logo {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  display: inline-block;
+  padding: .4rem .6rem;
+  color: #e0eefc;
+  border-radius: .4rem;
+}
+
+.menu a:hover {
+  background: #1f567d;
+  color: #fff;
+}
+
+.menu a:focus-visible {
+  outline: 3px solid #f2c14e;
+  outline-offset: 2px;
+}
+
+/* ----- Вводная часть ----- */
+.intro {
+  padding-top: 2rem;
+}
+
+.intro p {
+  max-width: 65ch;
+}
+
+/* Список с маркерами */
+.features {
+  padding-left: 1.25rem;
+  margin: 0 0 2rem;
+}
+
+.features li {
+  margin-bottom: .4rem;
+}
+
+.features li::marker {
+  color: #075985;
+}
+
+/* ----- Карточки (Grid) ----- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  padding: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .8rem;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(0 0 0 / .08);
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: .6rem;
+  display: block;
+  margin-bottom: .75rem;
+}
+
+.card__caption {
+  font-size: .9rem;
+  color: #4a5a6a;
+  margin-bottom: .5rem;
+}
+
+/* СПЕЦ. ТРЕБОВАНИЕ 2: длительность — насыщенный шрифт + контрастный фон */
+.duration {
+  display: inline-block;
+  margin-top: .5rem;
+  margin-bottom: 0;
+  padding: .35rem .7rem;
+  font-weight: 700;
+  color: #143d59;
+  background: #fde68a;
+  border-radius: .4rem;
+  font-size: .95rem;
+}
+
+/* ----- Таблица ----- */
+.table-scroll {
+  overflow-x: auto;
+  margin-bottom: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  padding: .5rem 0;
+  font-weight: 700;
+  color: #143d59;
+}
+
+th, td {
+  padding: .75rem;
+  border: 1px solid #cbd5e1;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead {
+  background: #143d59;
+  color: #fff;
+}
+
+tbody tr:nth-child(even) {
+  background: #eef4f8;
+}
+
+tbody tr:hover {
+  background: #dbeafe;
+}
+
+.number {
+  text-align: right;
+}
+
+/* СПЕЦ. ТРЕБОВАНИЕ 1: строка вводного занятия */
+tr.starter {
+  background: #dcfce7;
+  font-weight: 700;
+  border-left: 4px solid #166534;
+}
+
+tr.starter td {
+  color: #14532d;
+}
+
+/* ----- Контакты ----- */
+.contacts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.contacts__block {
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: .8rem;
+}
+
+.contacts__block h3 {
+  margin-bottom: .5rem;
+  color: #143d59;
+}
+
+.contacts__block address {
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.contacts__block p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ----- Форма ----- */
+.signup-form {
+  max-width: 640px;
+  background: #fff;
+  padding: 1.25rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .8rem;
+  margin-bottom: 2rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+  border: none;
+  padding: 0;
+}
+
+.field label,
+.field legend {
+  display: block;
+  font-weight: 700;
+  margin-bottom: .35rem;
+  color: #143d59;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: .65rem;
+  border: 1px solid #64748b;
+  border-radius: .4rem;
+  background: #fff;
+}
+
+input[type="text"]:focus-visible,
+input[type="email"]:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #a16207;
+  outline-offset: 3px;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-weight: 400;
+  margin-bottom: .35rem;
+}
+
+.button {
+  padding: .7rem 1.4rem;
+  background: #075985;
+  color: #fff;
+  border: none;
+  border-radius: .5rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color .2s ease;
+}
+
+.button:hover {
+  background: #143d59;
+}
+
+.form-note {
+  font-size: .875rem;
+  color: #4a5a6a;
+  margin-top: .75rem;
+  margin-bottom: 0;
+}
+
+/* ----- Подвал ----- */
+.site-footer {
+  background: #143d59;
+  color: #e0eefc;
+  padding: 1.25rem 0;
+  margin-top: 2rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: .9rem;
+}
+
+.site-footer a {
+  color: #fde68a;
+}
+
+.site-footer a:focus-visible {
+  outline: 3px solid #fde68a;
+  outline-offset: 3px;
+}
+
+.footer-contacts {
+  color: #c7dbee;
+}
+
+/* ============================================================
+   Адаптивность: 1280 / 768 / 360
+   ============================================================ */
+
+/* Планшеты и небольшие ноутбуки */
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contacts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Мобильные (768px и уже) */
+@media (max-width: 768px) {
+  h1 { font-size: 1.7rem; }
+  h2 { font-size: 1.3rem; }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts {
+    grid-template-columns: 1fr;
+  }
+
+  .signup-form {
+    padding: 1rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+  }
+}
+
+/* Очень узкие экраны (360px и уже) */
+@media (max-width: 400px) {
+  h1 { font-size: 1.5rem; }
+
+  .menu {
+    gap: .35rem .75rem;
+  }
+
+  .menu a {
+    padding: .35rem .45rem;
+  }
+
+  th, td {
+    padding: .5rem;
+    font-size: .95rem;
+  }
+}
