@@ -1,0 +1,104 @@
+/* Единый файл стилей сборника практических работ.
+   Подключается всеми страницами-указателями и страницами работ.
+   Правила привязаны к классам .site и .back-link, поэтому не меняют
+   собственное оформление работ. */
+
+:root {
+  --ws-ink: #183d37;
+  --ws-muted: #4f6a63;
+  --ws-bg: #eef3f1;
+  --ws-card: #ffffff;
+  --ws-line: #cbded8;
+  --ws-main: #174e48;
+  --ws-accent: #d76a32;
+}
+
+/* ---------- страницы сборника (главная и указатели работ) ---------- */
+body.site {
+  margin: 0;
+  background: var(--ws-bg);
+  color: var(--ws-ink);
+  font: 16px/1.55 Arial, Helvetica, sans-serif;
+}
+.site * { box-sizing: border-box; }
+.site .top { background: var(--ws-main); color: #fff; }
+.site .top .wrap { display: flex; align-items: center; gap: 16px; padding: 22px 16px; }
+.site .top svg { flex: none; width: 56px; height: 56px; }
+.site .top h1 { margin: 0; font-size: clamp(22px, 4.5vw, 34px); line-height: 1.15; }
+.site .top p { margin: 4px 0 0; opacity: .88; }
+.site .wrap { max-width: 1040px; margin: 0 auto; }
+.site main { padding: 22px 16px 32px; }
+.site h2 { margin: 0 0 6px; font-size: 20px; }
+.site p { margin: 0 0 10px; }
+.site a { color: var(--ws-main); }
+.site .lead { margin-bottom: 18px; color: var(--ws-muted); }
+
+/* сетка карточек: на телефоне — одна колонка (работа 8) */
+.site .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  gap: 14px;
+}
+.site .card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+  background: var(--ws-card);
+  border: 1px solid var(--ws-line);
+  border-radius: 12px;
+  color: var(--ws-ink);
+  text-decoration: none;
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+.site a.card:hover, .site a.card:focus-visible {
+  border-color: var(--ws-main);
+  box-shadow: 0 4px 14px rgba(23, 78, 72, .15);
+  transform: translateY(-2px);
+  outline: none;
+}
+.site .card .num { font-size: 13px; font-weight: bold; letter-spacing: .06em; color: var(--ws-accent); text-transform: uppercase; }
+.site .card h2 { font-size: 18px; }
+.site .card p { margin: 0; color: var(--ws-muted); font-size: 14px; }
+.site .card .tags { margin-top: auto; padding-top: 8px; font-size: 13px; color: var(--ws-main); }
+.site .card.project { border: 2px solid var(--ws-accent); }
+
+.site .panel { background: var(--ws-card); border: 1px solid var(--ws-line); border-radius: 12px; padding: 18px; margin-top: 16px; }
+.site .list { margin: 0; padding-left: 20px; }
+.site .list li { margin: 6px 0; }
+.site table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 15px; }
+.site th, .site td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--ws-line); vertical-align: top; }
+.site th { background: #e4f1eb; }
+.site code, .site pre { font-family: Consolas, "Courier New", monospace; }
+.site code { background: #e4f1eb; padding: 1px 5px; border-radius: 4px; }
+.site pre { background: #102f2b; color: #e4f1eb; padding: 12px 14px; border-radius: 8px; overflow-x: auto; font-size: 14px; }
+.site mark { background: #fde7d9; padding: 0 3px; }
+.site footer { padding: 0 16px 28px; color: var(--ws-muted); font-size: 13px; }
+
+/* ---------- ссылка «к списку работ» на страницах работ ---------- */
+a.back-link {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 9999;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #174e48;
+  color: #fff;
+  font: bold 14px/1.2 Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+a.back-link:hover, a.back-link:focus-visible { background: #d76a32; color: #fff; outline: none; }
+
+@media (max-width: 600px) {
+  .site .top .wrap { padding: 16px; }
+  .site .top svg { width: 44px; height: 44px; }
+  .site table { font-size: 14px; }
+}
+
+/* Отчёт со скриншотами (работа 1) */
+.site .report img { display: block; max-width: 100%; height: auto; margin: 10px 0; border: 1px solid var(--ws-line); border-radius: 6px; }
+.site .report h2 { margin-top: 28px; }
+.site .report h2:first-child { margin-top: 0; }
+.site .report table { display: block; overflow-x: auto; }
