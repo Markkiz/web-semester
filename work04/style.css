@@ -1,0 +1,97 @@
+/* ===== База ===== */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 0 1rem 2rem;
+  font: 16px/1.55 system-ui, Segoe UI, Roboto, sans-serif;
+  color: #1d2733;
+  background: #f7f9fb;
+}
+main { max-width: 960px; margin: 0 auto; }
+h1, h2, h3 { line-height: 1.25; }
+h1 { margin: 1rem 0 .25rem; font-size: 1.9rem; }
+h2 { margin: 2rem 0 .75rem; border-bottom: 2px solid #c9d7e6; padding-bottom: .25rem; }
+a { color: #1b5fa8; }
+a:focus-visible { outline: 3px solid #f0a202; outline-offset: 2px; }
+
+/* ===== Изображения ===== */
+/* Центральное изображение: подпись и пропорции (Пример 2) */
+.hero img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.hero { margin: 0 0 1rem; }
+.hero figcaption { font-size: .95rem; color: #46545f; margin-top: .4rem; }
+
+/* Деталь: обтекание и рамка (Пример 3, современный вариант) */
+.illustration {
+  float: left;
+  margin: 0 1rem 1rem 0;
+  border: 2px solid #456;
+  max-width: 100%;
+  height: auto;
+  background: #fff;
+}
+.clear-after { clear: both; }
+
+/* ===== Декоративный фон секции (Пример 4) ===== */
+.gallery {
+  background-image: url("images/pattern.png");
+  background-size: cover;
+  background-position: center;
+  background-color: #e8eef5; /* подстраховка, если фон не прогрузился */
+  padding: 1rem;
+  border-radius: 8px;
+}
+.gallery img { max-width: 100%; height: auto; }
+.gallery a { display: inline-block; margin: 0 .5rem .5rem 0; }
+.gallery a img { border: 2px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+
+/* ===== Карта: фиксированный размер (Пример 5) ===== */
+.map-scroll { overflow-x: auto; padding-bottom: .5rem; }
+.map-scroll img { display: block; } /* не задаём max-width: сломает координаты */
+
+/* ===== Таблицы ===== */
+table {
+  margin-inline: auto;      /* современная замена align="center" */
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 100%;
+  background: #fff;
+}
+caption {
+  caption-side: top;
+  font-weight: 600;
+  padding: .5rem 0;
+  text-align: left;
+  color: #21313f;
+}
+th, td {
+  border: 1px solid #789;   /* замена border="1" */
+  padding: 8px 10px;        /* замена cellpadding="8" */
+  vertical-align: top;
+}
+thead th { background: #e5eff7; }
+tbody th { text-align: left; background: #f3f7fb; }
+tfoot th, tfoot td { font-weight: 700; background: #eef4fa; }
+
+/* Широкая таблица: прокрутка на узком экране (Пример 5) */
+.table-scroll { overflow-x: auto; }
+
+/* Таблица с декоративным фоном (Пример 5) */
+.summary {
+  min-width: 34rem;
+  background-image: url("images/table-pattern.png");
+  background-size: cover;
+}
+.summary th,
+.summary td {
+  background: rgba(255, 255, 255, .92); /* читаемость данных поверх фона */
+}
+
+/* ===== Узкое окно ===== */
+@media (max-width: 600px) {
+  h1 { font-size: 1.5rem; }
+  .illustration { float: none; display: block; margin: 0 0 1rem; }
+}

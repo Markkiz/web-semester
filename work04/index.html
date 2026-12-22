@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<link rel="stylesheet" href="../css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Учебная робототехника — вариант 04</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="back-link" href="../index.html">← Все работы</a>
+
+<header>
+  <h1>Учебная робототехника</h1>
+  <p>Учебный макет: компоненты, сравнение характеристик и план тестов
+     учебного робота. Все изображения и данные — локальные и условные.</p>
+</header>
+
+<main>
+
+  <!-- ============ ЧАСТЬ 1. ИЗОБРАЖЕНИЯ ============ -->
+
+  <section id="hero" class="hero-section">
+    <h2>Общий вид</h2>
+
+    <figure class="hero">
+      <img src="images/cover.jpg"
+           alt="Учебный робот на колёсной платформе с датчиком расстояния"
+           width="800" height="450">
+      <figcaption>Рисунок 1 — учебный робот, общий вид</figcaption>
+    </figure>
+
+    <!-- Деталь: обтекание + рамка (современный CSS) -->
+    <img class="illustration" src="images/detail.jpg"
+         alt="Узел крепления датчика расстояния на передней панели робота"
+         width="240" height="160">
+    <p>Датчик расстояния крепится на передней панели робота и направлен
+       вперёд по ходу движения. Крепление допускает регулировку угла наклона,
+       что важно при настройке порогов срабатывания. На рисунке слева показан
+       узел подключения: разъём питания, сигнальный провод и винты фиксации.</p>
+    <p>Перед первым запуском проверьте полярность питания и надёжность
+       фиксации разъёма — это исключает ложные срабатывания при движении.</p>
+    <h3 class="clear-after">Перечень узлов</h3>
+
+    <!-- Галерея: две миниатюры-ссылки на крупные файлы + декоративный фон -->
+    <section class="gallery">
+      <h2>Фотографии компонентов</h2>
+      <a href="images/photo-1.jpg">
+        <img src="images/photo-1.jpg"
+             alt="Открыть крупное фото датчика расстояния"
+             width="320" height="210" loading="lazy">
+      </a>
+      <a href="images/photo-2.jpg">
+        <img src="images/photo-2.jpg"
+             alt="Открыть крупное фото сервопривода"
+             width="320" height="210" loading="lazy">
+      </a>
+      <img src="images/icon.png" alt="" width="32" height="32">
+    </section>
+  </section>
+
+  <!-- ============ КАРТА ИЗОБРАЖЕНИЯ ============ -->
+
+  <section id="scheme">
+    <h2>Схема модулей</h2>
+    <div class="map-scroll">
+      <img src="images/plan.svg" usemap="#plan"
+           alt="Схема: слева сравнение компонентов, справа план тестов"
+           width="600" height="240">
+      <map name="plan">
+        <area shape="rect" coords="0,0,299,239"
+              href="#compare" alt="Перейти к таблице сравнения">
+        <area shape="rect" coords="300,0,599,239"
+              href="#summary" alt="Перейти к плану тестов">
+      </map>
+    </div>
+  </section>
+
+  <!-- ============ ЧАСТЬ 2. ТАБЛИЦЫ ============ -->
+
+  <!-- Таблица 1. Каталог -->
+  <section id="catalog">
+    <h2>Каталог компонентов</h2>
+    <table id="catalog-table">
+      <caption>Компоненты учебного робота и их назначение</caption>
+      <thead>
+        <tr>
+          <th scope="col">Компонент</th>
+          <th scope="col">Назначение</th>
+          <th scope="col">Кол-во, шт.</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="item-sensor">
+          <th scope="row">Датчик расстояния</th>
+          <td>Измерение дистанции до препятствия</td>
+          <td>2</td>
+        </tr>
+        <tr>
+          <th scope="row">Сервопривод</th>
+          <td>Поворот захвата и манипулятора</td>
+          <td>4</td>
+        </tr>
+        <tr>
+          <th scope="row">Контроллер</th>
+          <td>Управление приводами и датчиками</td>
+          <td>1</td>
+        </tr>
+        <tr>
+          <th scope="row">Аккумулятор</th>
+          <td>Питание платформы</td>
+          <td>1</td>
+        </tr>
+      </tbody>
+    </table>
+    <p><a href="#item-sensor">Перейти к строке «Датчик расстояния»</a></p>
+  </section>
+
+  <!-- Таблица 2. Сравнение с группировкой -->
+  <section id="compare">
+    <h2>Сравнение компонентов</h2>
+    <table id="compare-table">
+      <caption>Сравнение потребления и цены двух вариантов датчика</caption>
+      <thead>
+        <tr>
+          <th rowspan="2" scope="col">Датчик</th>
+          <th colspan="2" scope="colgroup">Параметры</th>
+        </tr>
+        <tr>
+          <th scope="col">Потребление, мА</th>
+          <th scope="col">Цена, ₽</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">A (ультразвуковой)</th>
+          <td>15</td>
+          <td>650</td>
+        </tr>
+        <tr>
+          <th scope="row">Б (инфракрасный)</th>
+          <td>10</td>
+          <td>420</td>
+        </tr>
+        <tr>
+          <th scope="row">В (лазерный)</th>
+          <td>25</td>
+          <td>1 200</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Таблица 3. План тестов с итогом -->
+  <section id="summary">
+    <h2>План тестов по дням</h2>
+    <div class="table-scroll">
+      <table id="summary-table" class="summary">
+        <caption>План тестов: количество прогонов за неделю</caption>
+        <thead>
+          <tr>
+            <th scope="col">День</th>
+            <th scope="col">Датчик A</th>
+            <th scope="col">Датчик Б</th>
+            <th scope="col">Всего</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Пн</th><td>4</td><td>2</td><td>6</td></tr>
+          <tr><th scope="row">Вт</th><td>3</td><td>3</td><td>6</td></tr>
+          <tr><th scope="row">Ср</th><td>5</td><td>1</td><td>6</td></tr>
+          <tr><th scope="row">Чт</th><td>2</td><td>4</td><td>6</td></tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">Итого</th>
+            <td>14</td>
+            <td>10</td>
+            <td>24</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Учебный макет, вариант 04. Все данные условные.</p>
+</footer>
+
+</body>
+</html>

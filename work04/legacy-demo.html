@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<link rel="stylesheet" href="../css/style.css">
+  <meta charset="UTF-8">
+  <title>Legacy-демонстрация — сравнение с CSS</title>
+  <style>
+    .modern-img { float: left; margin: 0 1rem 1rem 0;
+                  border: 2px solid #456; }
+    .modern-table { margin-inline: auto; border-collapse: collapse; }
+    .modern-table th, .modern-table td {
+      border: 1px solid #456; padding: 8px; background: #fff;
+    }
+    .legacy-table { background-image: none; }
+    .modern-bg { background-image: url("images/table-pattern.png"); }
+  </style>
+</head>
+<body>
+<a class="back-link" href="../index.html">← Все работы</a>
+  <h1>Legacy-демонстрация</h1>
+
+  <h2>1. Обтекание и рамка изображения</h2>
+  <p>Старый фрагмент:</p>
+  <img src="images/detail.jpg" alt="Деталь (старый способ)"
+       align="left" border="2" width="200" height="140">
+  <p style="clear:both">Современный фрагмент:</p>
+  <img class="modern-img" src="images/detail.jpg"
+       alt="Деталь (современный способ)" width="200" height="140">
+  <p style="clear:both">Старые <code>align="left"</code> и <code>border="2"</code>
+     заменены CSS: <code>float: left; margin; border: 2px solid #456</code>.</p>
+
+  <h2>2. Таблица</h2>
+  <p>Старый фрагмент:</p>
+  <table class="legacy-table" border="1" cellpadding="8" align="center">
+    <tr><th>Компонент</th><th>Кол-во</th></tr>
+    <tr><td>Датчик</td><td>2</td></tr>
+  </table>
+  <p>Современный фрагмент:</p>
+  <table class="modern-table">
+    <caption>Компоненты</caption>
+    <tr><th scope="col">Компонент</th><th scope="col">Кол-во</th></tr>
+    <tr><td>Датчик</td><td>2</td></tr>
+  </table>
+  <p>Соответствия: <code>border="1"</code> → <code>border: 1px solid</code>;
+     <code>cellpadding="8"</code> → <code>padding: 8px</code>;
+     <code>align="center"</code> → <code>margin-inline: auto</code>;
+     <code>background="..."</code> → <code>background-image</code>.</p>
+</body>
+</html>
